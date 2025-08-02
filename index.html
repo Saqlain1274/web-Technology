@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestial Wonders</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Use a simple, elegant font for the celestial theme -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Celestial Wonders</a>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="phenomena">Phenomena</a></li>
+                <!-- All 16 phenomena articles are now directly in the main navigation -->
+                <li><a href="#" class="nav-link" data-page="article-aurora">The Northern Lights</a></li>
+                <li><a href="#" class="nav-link" data-page="article-supernova">Supernovae</a></li>
+                <li><a href="#" class="nav-link" data-page="article-blackhole">Black Holes</a></li>
+                <li><a href="#" class="nav-link" data-page="article-nebula">Nebulae</a></li>
+                <li><a href="#" class="nav-link" data-page="article-quasar">Quasars</a></li>
+                <li><a href="#" class="nav-link" data-page="article-pulsar">Pulsars</a></li>
+                <li><a href="#" class="nav-link" data-page="article-exoplanet">Exoplanets</a></li>
+                <li><a href="#" class="nav-link" data-page="article-meteoroid">Meteoroids</a></li>
+                <li><a href="#" class="nav-link" data-page="article-comet">Comets</a></li>
+                <li><a href="#" class="nav-link" data-page="article-andromeda">Andromeda Galaxy</a></li>
+                <li><a href="#" class="nav-link" data-page="article-solareclipse">Solar Eclipse</a></li>
+                <li><a href="#" class="nav-link" data-page="article-lunareclipse">Lunar Eclipse</a></li>
+                <li><a href="#" class="nav-link" data-page="article-milkyway">The Milky Way</a></li>
+                <li><a href="#" class="nav-link" data-page="article-cosmicmicrowave">Cosmic Microwave Background</a></li>
+                <li><a href="#" class="nav-link" data-page="article-gravitational">Gravitational Lensing</a></li>
+                <li><a href="#" class="nav-link" data-page="article-darkmatter">Dark Matter</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <!-- Home Section (Page 1) -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1>Explore the Cosmos</h1>
+                <p>Journey through the universe and discover the breathtaking beauty of celestial phenomena.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Explore Now</a>
+            </div>
+        </section>
+
+        <!-- Phenomena Section (Page 2) -->
+        <section id="phenomena" class="section">
+            <h1>Cosmic Phenomena</h1>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">From the breathtaking dance of the aurora to the violent beauty of supernovae, the cosmos is full of wonders. Click on a card to learn more.</p>
+            <div class="phenomena-grid">
+                
+                <!-- Card 1: Aurora (Links to Page 5) -->
+                <div class="phenomena-card" data-page="article-aurora">
+                    <img src="https://placehold.co/600x400/1e2a3c/c5c6c7?text=Aurora" alt="Aurora Borealis">
+                    <h3>The Northern Lights (Aurora Borealis)</h3>
+                    <p>A natural light display in the Earth's sky, predominantly seen in high-latitude regions.</p>
+                </div>
+
+                <!-- Card 2: Supernova (Links to Page 6) -->
+                <div class="phenomena-card" data-page="article-supernova">
+                    <img src="https://placehold.co/600x400/2a1e3c/c5c6c7?text=Supernova" alt="Supernova Explosion">
+                    <h3>Supernovae: Star Death</h3>
+                    <p>A stellar explosion that briefly outshines an entire galaxy, radiating as much energy as the Sun is expected to emit over its entire life span.</p>
+                </div>
+                
+                <!-- Card 3: Black Holes (Links to Page 7) -->
+                <div class="phenomena-card" data-page="article-blackhole">
+                    <img src="https://placehold.co/600x400/3c2a1e/c5c6c7?text=Black+Hole" alt="Artist's rendering of a Black Hole">
+                    <h3>The Enigma of Black Holes</h3>
+                    <p>A region of spacetime where gravity is so strong that nothing—no particles or even electromagnetic radiation such as light—can escape from it.</p>
+                </div>
+
+                <!-- New Cards (Linking to pages 8-20) -->
+                <div class="phenomena-card" data-page="article-nebula">
+                    <img src="https://placehold.co/600x400/1e3c2a/c5c6c7?text=Nebula" alt="A star-forming Nebula">
+                    <h3>Nebulae: Stellar Nurseries</h3>
+                    <p>Vast clouds of gas and dust in space, where new stars and planetary systems are born.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-quasar">
+                    <img src="https://placehold.co/600x400/3c1e2a/c5c6c7?text=Quasar" alt="Quasar">
+                    <h3>Quasars: The Brightest Objects</h3>
+                    <p>Extremely luminous active galactic nuclei, powered by supermassive black holes.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-pulsar">
+                    <img src="https://placehold.co/600x400/1e3c3c/c5c6c7?text=Pulsar" alt="Pulsar">
+                    <h3>Pulsars: Cosmic Lighthouses</h3>
+                    <p>Highly magnetized rotating neutron stars that emit beams of electromagnetic radiation.</p>
+                </div>
+                
+                <div class="phenomena-card" data-page="article-exoplanet">
+                    <img src="https://placehold.co/600x400/3c3c1e/c5c6c7?text=Exoplanet" alt="Exoplanet">
+                    <h3>Exoplanets: Worlds Beyond Our Own</h3>
+                    <p>Planets that orbit a star other than the Sun, offering clues about life elsewhere in the universe.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-meteoroid">
+                    <img src="https://placehold.co/600x400/3c1e3c/c5c6c7?text=Meteoroid" alt="Meteoroid">
+                    <h3>Meteoroids: Space Rocks</h3>
+                    <p>Small rocky or metallic bodies in outer space that burn up in the atmosphere as meteors.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-comet">
+                    <img src="https://placehold.co/600x400/1e3c2a/c5c6c7?text=Comet" alt="Comet">
+                    <h3>Comets: The Dirty Snowballs</h3>
+                    <p>Icy bodies in the solar system that, when passing close to the sun, warm up and release gases.</p>
+                </div>
+                
+                <div class="phenomena-card" data-page="article-andromeda">
+                    <img src="https://placehold.co/600x400/3c2a1e/c5c6c7?text=Andromeda" alt="Andromeda Galaxy">
+                    <h3>Andromeda: Our Galactic Neighbor</h3>
+                    <p>The closest major galaxy to the Milky Way, visible to the naked eye.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-solareclipse">
+                    <img src="https://placehold.co/600x400/3c1e2a/c5c6c7?text=Solar+Eclipse" alt="Solar Eclipse">
+                    <h3>Solar Eclipse: The Sun's Shadow</h3>
+                    <p>A phenomenon where the Moon passes between the Sun and Earth, casting a shadow on Earth.</p>
+                </div>
+                
+                <div class="phenomena-card" data-page="article-lunareclipse">
+                    <img src="https://placehold.co/600x400/1e3c3c/c5c6c7?text=Lunar+Eclipse" alt="Lunar Eclipse">
+                    <h3>Lunar Eclipse: The Moon's Shadow</h3>
+                    <p>An event that occurs when the Earth passes between the Sun and the Moon, casting a shadow on the Moon.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-milkyway">
+                    <img src="https://placehold.co/600x400/3c3c1e/c5c6c7?text=Milky+Way" alt="Milky Way Galaxy">
+                    <h3>The Milky Way: Our Home Galaxy</h3>
+                    <p>The galaxy that contains our Solar System, a spiral galaxy with billions of stars.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-cosmicmicrowave">
+                    <img src="https://placehold.co/600x400/3c1e3c/c5c6c7?text=Cosmic+Microwave" alt="Cosmic Microwave Background">
+                    <h3>Cosmic Microwave Background</h3>
+                    <p>The faint afterglow of the Big Bang, filling the entire universe.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-gravitational">
+                    <img src="https://placehold.co/600x400/1e3c2a/c5c6c7?text=Gravitational" alt="Gravitational Lensing">
+                    <h3>Gravitational Lensing</h3>
+                    <p>The bending of light by a massive object, acting like a cosmic magnifying glass.</p>
+                </div>
+
+                <div class="phenomena-card" data-page="article-darkmatter">
+                    <img src="https://placehold.co/600x400/3c2a1e/c5c6c7?text=Dark+Matter" alt="Dark Matter">
+                    <h3>Dark Matter and Dark Energy</h3>
+                    <p>The mysterious, unseen components of the universe that make up most of its mass and energy.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- About Section (Page 3) -->
+        <section id="about" class="section">
+            <div class="page-content">
+                <h1>About Celestial Wonders</h1>
+                <p>Welcome to Celestial Wonders, your portal to the most amazing events happening in our universe. We are dedicated to sharing the beauty and science behind astronomical phenomena, from the planets in our solar system to the distant galaxies.</p>
+                <p>Our goal is to make the wonders of the cosmos accessible to everyone, from novice stargazers to seasoned astronomy enthusiasts. We believe that by looking up, we can gain a new perspective on our place in the universe.</p>
+            </div>
+        </section>
+        
+        <!-- Contact Section (Page 4) -->
+        <section id="contact" class="section">
+            <div class="page-content">
+                <h1>Get in Touch</h1>
+                <p style="text-align: center;">Have a question about the cosmos or a suggestion for our site? We'd love to hear from you!</p>
+                <form id="contact-form" class="contact-form">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+                <div id="success-message" class="success-message">
+                    Thank you! Your message has been sent. We'll get back to you soon.
+                </div>
+            </div>
+        </section>
+
+        <!-- Article Pages (5-20) -->
+        <section id="article-aurora" class="section">
+            <div class="page-content">
+                <h1>The Northern Lights</h1>
+                <p>The Northern Lights, also known as the Aurora Borealis, are a stunning celestial light show that occurs when charged particles from the sun collide with gases in Earth's atmosphere. This spectacular display is most often visible in the polar regions, creating a breathtaking curtain of light in the night sky.</p>
+                <p>The colors of the aurora are determined by the type of gas particles involved. Oxygen atoms produce green and reddish colors, while nitrogen atoms create blue and purple light. The strength and intensity of the aurora depend on the activity of the sun and the flow of the solar wind.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-supernova" class="section">
+            <div class="page-content">
+                <h1>Supernovae: The Death of a Star</h1>
+                <p>A supernova is a massive explosion that occurs at the end of a star's life. When a star with a mass at least 8 to 10 times that of our sun runs out of nuclear fuel, it can no longer support its own gravity. The core collapses, and the outer layers are violently expelled into space, creating a brilliant, temporary star.</p>
+                <p>Supernovae are incredibly important in the universe. They are responsible for creating and distributing many of the elements necessary for life, such as iron, oxygen, and carbon. Without supernovae, our solar system and even our own bodies would not exist.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+        
+        <section id="article-blackhole" class="section">
+            <div class="page-content">
+                <h1>The Enigma of Black Holes</h1>
+                <p>Black holes are regions in space where gravity is so intense that nothing, not even light, can escape. They are formed from the remnants of massive stars after a supernova explosion. The gravitational pull is so strong that it warps the fabric of spacetime around it.</p>
+                <p>While black holes cannot be seen directly, their presence is inferred by their effect on surrounding matter and stars. As material falls into a black hole, it heats up and emits powerful X-rays, which can be detected by telescopes.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-nebula" class="section">
+            <div class="page-content">
+                <h1>Nebulae: Stellar Nurseries</h1>
+                <p>Nebulae are massive clouds of interstellar dust, hydrogen, helium, and other ionized gases. They are the birthplaces of stars, where gravity pulls together dense pockets of matter, which eventually ignite to form new stars.</p>
+                <p>These stellar nurseries are often visually stunning, with vibrant colors caused by the different elements being excited by the radiation of nearby stars. Famous nebulae include the Orion Nebula, the Eagle Nebula, and the Crab Nebula. They are a critical part of the cosmic cycle of birth and death, providing the raw materials for new generations of stars and planets.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-quasar" class="section">
+            <div class="page-content">
+                <h1>Quasars: The Brightest Objects</h1>
+                <p>Quasars, short for quasi-stellar radio sources, are some of the most luminous and powerful objects in the universe. They are believed to be the active cores of early galaxies, powered by supermassive black holes that consume vast amounts of matter, releasing an immense amount of energy in the process.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+        
+        <section id="article-pulsar" class="section">
+            <div class="page-content">
+                <h1>Pulsars: Cosmic Lighthouses</h1>
+                <p>A pulsar is a highly magnetized, rotating neutron star that emits a beam of electromagnetic radiation out of its magnetic poles. This radiation can only be observed when the beam is pointing towards the Earth, like a lighthouse. The rapid, regular pulses of radiation are what give pulsars their name.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-exoplanet" class="section">
+            <div class="page-content">
+                <h1>Exoplanets: Worlds Beyond Our Own</h1>
+                <p>An exoplanet is a planet that orbits a star outside of our solar system. The discovery of exoplanets has transformed our understanding of the universe, revealing that planets are common and come in a vast diversity of sizes and types. The search for habitable exoplanets is a major goal of modern astronomy.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+        
+        <section id="article-meteoroid" class="section">
+            <div class="page-content">
+                <h1>Meteoroids: Space Rocks</h1>
+                <p>Meteoroids are small rocky or metallic bodies in outer space. When a meteoroid enters the Earth's atmosphere, it heats up and burns, creating a streak of light known as a meteor or "shooting star." If a meteoroid survives its trip through the atmosphere and hits the ground, it is called a meteorite.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-comet" class="section">
+            <div class="page-content">
+                <h1>Comets: The Dirty Snowballs</h1>
+                <p>Comets are icy celestial bodies that, when they get close enough to the Sun, begin to sublimate and release gas and dust, creating a visible atmosphere and a long tail. They are often described as "dirty snowballs" and are remnants from the formation of our solar system.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-andromeda" class="section">
+            <div class="page-content">
+                <h1>Andromeda: Our Galactic Neighbor</h1>
+                <p>The Andromeda Galaxy (M31) is the closest major galaxy to the Milky Way. It is a spiral galaxy similar in structure to our own and is visible to the naked eye under dark skies. Andromeda and the Milky Way are on a collision course, but the collision is not expected for billions of years.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-solareclipse" class="section">
+            <div class="page-content">
+                <h1>Solar Eclipse: The Sun's Shadow</h1>
+                <p>A solar eclipse is a celestial event where the Moon passes between the Sun and Earth, and the Moon fully or partially blocks the Sun. This can only happen during a new moon, when the Sun, Moon, and Earth are in a straight line or nearly a straight line, with the Moon between the Sun and Earth.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+        
+        <section id="article-lunareclipse" class="section">
+            <div class="page-content">
+                <h1>Lunar Eclipse: The Moon's Shadow</h1>
+                <p>A lunar eclipse occurs when the Earth passes between the Sun and the Moon, and the Earth's shadow obscures the Moon or a portion of it. This can only happen when the Sun, Earth, and Moon are aligned and the Moon is in the full phase. The Moon often takes on a reddish hue during a total lunar eclipse.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-milkyway" class="section">
+            <div class="page-content">
+                <h1>The Milky Way: Our Home Galaxy</h1>
+                <p>The Milky Way is the galaxy that contains our Solar System. It is a barred spiral galaxy with a diameter of about 100,000–120,000 light-years. The Milky Way is composed of billions of stars, and its name is derived from its appearance as a hazy band of light in the night sky.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-cosmicmicrowave" class="section">
+            <div class="page-content">
+                <h1>Cosmic Microwave Background</h1>
+                <p>The Cosmic Microwave Background (CMB) is the faint echo of the Big Bang, the event that created the universe. It is a form of electromagnetic radiation that fills all of space. Studying the CMB has provided scientists with crucial information about the universe's age, composition, and evolution.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-gravitational" class="section">
+            <div class="page-content">
+                <h1>Gravitational Lensing</h1>
+                <p>Gravitational lensing is a phenomenon predicted by Albert Einstein's theory of general relativity. It occurs when a massive object, such as a galaxy cluster, bends the light from an object behind it. This can create distorted, magnified, or multiple images of the background object, acting like a cosmic magnifying glass.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+        <section id="article-darkmatter" class="section">
+            <div class="page-content">
+                <h1>Dark Matter and Dark Energy</h1>
+                <p>Dark matter and dark energy are two of the greatest mysteries in modern cosmology. Dark matter is a hypothetical form of matter that is thought to account for approximately 85% of the universe's mass. Dark energy is a hypothetical form of energy that is thought to be responsible for the accelerated expansion of the universe.</p>
+                <a href="#" class="cta-button" data-page="phenomena">Back to Phenomena</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Celestial Wonders. All rights reserved.</p>
+    </footer>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
